@@ -1,0 +1,12 @@
+============================= test session starts =============================
+platform win32 -- Python 3.11.9, pytest-8.4.2, pluggy-1.7.0 -- D:\VinUni\Learn\Phase2\lab\day19\lab19\.venv\Scripts\python.exe
+cachedir: .pytest_cache
+rootdir: D:\VinUni\Learn\Phase2\lab\day19\lab19
+configfile: lab\config\pytest.ini
+collecting ... collected 10 items / 7 deselected / 3 selected
+
+lab/tests/autograder/test_lab.py::test_m1_run_manifest_pins_snapshot_model_prompt_and_index PASSED [ 33%]
+lab/tests/autograder/test_lab.py::test_m1_time_travel_reconstructs_v1_from_manifest_without_rollback PASSED [ 66%]
+lab/tests/autograder/test_lab.py::test_m2_direct_path_blocks_writes_and_catalog_commits_atomically PASSED [100%]
+
+======================= 3 passed, 7 deselected in 0.27s =======================
