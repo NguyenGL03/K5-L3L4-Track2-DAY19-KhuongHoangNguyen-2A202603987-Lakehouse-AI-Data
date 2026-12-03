@@ -8,7 +8,7 @@
 |---|---|
 | Họ và tên | Khương Hoàng Nguyên |
 | MSSV | 2A202603987 |
-| Commit được nộp | [Điền mã commit chứa code, log và báo cáo] |
+| Commit được nộp | `bb208d9efde12fe0d85736ddc6e34eca56774754` |
 | Môi trường kiểm thử | Windows x64, Python 3.11.9, NumPy 2.0.2, pytest 8.4.2 trong `.venv` |
 
 ## 2. Tóm tắt cách làm
